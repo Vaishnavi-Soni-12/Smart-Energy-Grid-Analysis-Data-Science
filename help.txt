@@ -1,0 +1,21 @@
+HOW TO RUN PROJECT (VS CODE)
+
+1. Extract zip file
+2. Open folder in VS Code
+3. Open terminal
+
+4. Create virtual environment:
+python -m venv venv
+
+5. Activate:
+Windows: venv\Scripts\activate
+Mac/Linux: source venv/bin/activate
+
+6. Install dependencies:
+pip install -r requirements.txt
+
+7. Place dataset in:
+data/dataset.csv
+
+8. Run:
+streamlit run app.py
